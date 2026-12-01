@@ -69,3 +69,9 @@ just optimize
 workflow notes above for why a plain `cargo wasm` build is neither deployable nor checkable.
 It writes root-owned files from inside the container, so clean `artifacts/` with the
 container rather than a bare `rm -rf`.
+
+## Learned rules
+
+<!-- tribunal:learned-rules:start -->
+- Record deployments in `deployments/<network>-<contract>-<date>.md` (including the version in the contract component when applicable); include the network, code ID, transaction references, source commit, artifact path and SHA-256, optimizer version, and verification results, and verify the local artifact checksum against `xiond query wasm code-info <code-id>`.
+<!-- tribunal:learned-rules:end -->
