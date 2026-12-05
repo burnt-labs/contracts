@@ -2,8 +2,8 @@
   "files": {
     "memory/INDEX.md": "b30865c2d94baef23d069d56e7272fcf2d93c643fc17d72f574f8b5542a68cb8",
     "memory/notes/one-way-swap-rate-base-units.md": "20c7b4b59d72c0c1dc3fd1ff1dbfb8502c07ef5f3b8e5ff1662b7a52e3f68455",
-    "stats.json": "916dd5e8ccfc751a404487dfe7df02cf1a6e5667703f68bddf630e06c608655b"
+    "stats.json": "8c27eee36f54927dd828c1f2dfdb68a10aac6592be01fa9cb93c76185b25ef18"
   },
-  "sealed": "5818d0b2725b31d73333f5d63a78ec82762213f9",
+  "sealed": "e3ea85303dbded1c04b6bf1f90657c7f5274928e",
   "version": 1
 }
