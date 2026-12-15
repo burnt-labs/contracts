@@ -26,6 +26,9 @@ This repository contains the source code for smart contracts that can be deploye
 - **Marketplace**: NFT marketplace contract
 - **User Map**: User mapping functionality
 
+The one-way swap contract (USDC.noble -> VERONA) now lives in
+[burnt-labs/verona-swap-contract](https://github.com/burnt-labs/verona-swap-contract).
+
 ### Moved Contracts
 
 The core protocol contracts now live in their own repositories, each with its
